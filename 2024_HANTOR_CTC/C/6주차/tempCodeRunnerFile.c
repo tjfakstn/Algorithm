@@ -1,0 +1,2 @@
+
+    printf("%lld", bunJa/bunMo);
